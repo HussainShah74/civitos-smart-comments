@@ -1,0 +1,15 @@
+We can extend it to add all these enhancements to make it better / prod level:
+
+1. Replace the rule-based classifier with an LLM-backed moderation service returning confidence scores and categories.
+
+2. Move comment classification to an asynchronous background pipeline for better UX and scalability.
+
+3. Evolve flagged into a full moderation workflow (pending, approved, rejected, needs_review).
+
+4. Add a moderator dashboard with filtering, actions, and audit trails.
+
+5. Store explainability metadata (reason, model version, confidence) for each classification.
+
+6. Introduce pagination, caching, and event-driven hooks for scale and integrations.
+
+7. Add observability around moderation accuracy, latency, and false positives/negatives.
